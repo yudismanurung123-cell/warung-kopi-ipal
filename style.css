@@ -56,9 +56,7 @@ table {
 	padding: 40px 20px;
 }
 
-.body {
-	font-family: cinzel;
-}
+
 
 .container-utama .judul {
 	font-size: 25px;
@@ -208,7 +206,7 @@ img {
 }
 
 .menu h2 {
-	font-family: times new roman, Helvetica, Arial, sans-serif;
+	font-family: "times new roman", Helvetica, Arial, sans-serif;
 	font-size: 15px;
 	font-weight: bold;
 	color: #7a6930;	
@@ -255,5 +253,122 @@ img {
 	font-size: 15px;
 	margin-top: -1px;
 }
+
+
+.container-kedua {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	height: 150px;
+	background-color: #bfbfa6;
+}
+
+.quotes {
+	color: #233304;
+	font-size: 20px;
+	font-style: oblique;
+	text-align: center;
+	justify-content: lef;
+	display: inline;
+	margin : auto;
+	width: 650px;
+}
+
+.container-kedua h3 {
+	font-family: times new roman, Helvetica, Arial, sans-serif;
+	font-size: 30px;
+	font-style: italic;
+	font-weight: bold;
+	color: #7a6930;
+
+}
+
+
+.container-ketiga {
+	width: auto;
+	height: 280px;
+	background-color: white;
+	margin: auto;
+	padding: 40px 20px;
+}
+
+
+.container-ketiga h2 {
+	font-family: "times new roman", Helvetica, Arial, sans-serif;
+	font-size: 20px;
+	font-weight: bold;
+	color: #7a6930;	
+}	
+
+.container-ketiga h3 {
+	font-family: times new roman, Helvetica, Arial, sans-serif;
+	font-size: 35px;
+	color: black;
+	font-style: oblique;
+	margin-right: 20px;
+}
+
+.ikon div {
+	width: 200px;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	display: inline-block;
+	margin-top: 70px;
+}
+
+.ikon {
+	text-align: center;
+	width: 100%;
+}
+
+.ikon h4 {
+	font-weight: bold;
+	font-size: 20px;
+}
+
+.container-keempat {
+	width: auto;
+	height: 250px;
+	background-color: white;
+	margin: auto;
+	padding: 40px 20px;
+}
+
+.container-keempat h2 {
+	font-family: "times new roman", Helvetica, Arial, sans-serif;
+	font-size: 20px;
+	font-weight: bold;
+	color: #7a6930;
+}
+
+.container-keempat div {
+	width: 300px;
+	height: 150px;
+	display: inline-block;
+	background-color: white;
+	margin-top: 40px;
+	margin-left: 10px;
+	text-align: center;
+}
+
+.container-keempat h4 {
+	font-weight: bold;
+	font-size: 15px;
+}
+
+.footer {
+	background-color: #bfbfa6;
+	color: #7a6930;
+	height: 30px;
+}
+.footer .copy {
+	text-align: center;
+	color: #233304;
+	font-size: 20px;
+	padding: 5px;
+}
+
+
 
 
