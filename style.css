@@ -66,7 +66,8 @@ table {
 	margin: 0;
 	}
 
-.navbar {
+.container-utama .nav {
+	background-image: url(assets/images/logo1.png);
 	display: flex;
 	align-items: center;
 }
@@ -123,7 +124,7 @@ img {
 	background-color: #3E2723;
 }
 
-.tentangkami {
+.tentang-kami {
 	width: auto;
 	height: 270px;
 	background-color: white;
@@ -131,14 +132,14 @@ img {
 	padding: 40px 20px;
 }
 
-.tentangkami h2 {
+.tentang-kami h2 {
 	font-family: times new roman, Helvetica, Arial, sans-serif;
 	font-size: 15px;
 	font-weight: bold;
 	color: #7a6930;	
 }
 
-.tentangkami h3 {
+.tentang-kami h3 {
 	font-family: times new roman, Helvetica, Arial, sans-serif;
 	font-size: 35px;
 	color: black;
@@ -146,7 +147,7 @@ img {
 	font-style: oblique;
 }
 
-.tentangkami p {
+.tentang-kami p {
 	font-family: times new roman, Helvetica, Arial, sans-serif;
 	font-size: 15px;
 	font-variant: small-caps;
@@ -164,26 +165,9 @@ img {
 
 .histori div {
 	width: 200px;
-}
-
-.tahun1 {
 	font-family: times new roman, Helvetica, Arial, sans-serif;
 	font-size: 50px;
 	font-weight: bold;
-	color: #7a6930;
-}
-
-.jenis1 {
-	font-family: times new roman, Helvetica, Arial, sans-serif;
-	font-size: 50px;
-	font-weight: bold;
-	color: #7a6930;
-}
-
-.pelanggan1 {
-	font-family: times new roman, Helvetica, Arial, sans-serif;
-	font-size: 50px;
-	font-weight: bold;	
 	color: #7a6930;
 }
 
@@ -232,7 +216,7 @@ img {
 	position: relative;
 }
 
-.menu-text div {
+.menu-text article {
 	width: 250px;
 	height: 200px;
 	text-align: left;
@@ -268,7 +252,7 @@ img {
 	font-size: 20px;
 	font-style: oblique;
 	text-align: center;
-	justify-content: lef;
+	justify-content: left;
 	display: inline;
 	margin : auto;
 	width: 650px;
@@ -357,12 +341,12 @@ img {
 	font-size: 15px;
 }
 
-.footer {
+footer {
 	background-color: #bfbfa6;
 	color: #7a6930;
 	height: 30px;
 }
-.footer .copy {
+footer .copy {
 	text-align: center;
 	color: #233304;
 	font-size: 20px;
